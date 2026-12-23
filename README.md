@@ -1,6 +1,6 @@
 # hypr dots — glass + green
 
-Hyprland 0.55 (Lua) · Quickshell (hand-written shell) · Matugen (colors from wallpaper) · NixOS.
+Hyprland 0.57 (Lua) · Quickshell (hand-written shell) · Matugen (colors from wallpaper) · NixOS.
 
 Packages and services live in `/etc/nixos` (`home/dgaillet/hyprland.nix`,
 `hosts/laptop-d/configuration.nix`). Everything here is plain files you edit

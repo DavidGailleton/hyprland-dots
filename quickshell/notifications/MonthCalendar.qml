@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import QtQuick.Controls
+import Quickshell
 import qs.services
 import qs.components
 
@@ -8,8 +9,13 @@ import qs.components
 ColumnLayout {
     id: root
     property date shown: new Date()
-    readonly property date today: new Date()
+    readonly property date today: clock.date
+    // new day (also after suspend): move the highlight and show the current month
+    readonly property int todayDay: today.getDate()
+    onTodayDayChanged: shown = new Date()
     spacing: 6
+
+    SystemClock { id: clock; precision: SystemClock.Minutes }
 
     RowLayout {
         Layout.fillWidth: true
